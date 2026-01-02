@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Happy New Year 2026 - Premium Celebration Greeting</title>
+    <meta name="description" content="Celebrate New Year 2026 with this beautiful, premium animated greeting card. Features elegant animations, confetti effects, and inspiring wishes for the new year.">
+    <meta name="keywords" content="Happy New Year 2026, New Year greeting, celebration, animated greeting card, New Year wishes">
+    <meta name="author" content="Chandan Mishra">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Loading Celebration...</p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- Premium Background Elements -->
+        <div class="background-gradient"></div>
+        <div class="light-streaks"></div>
+        <div class="bokeh-lights">
+            <div class="bokeh bokeh-1"></div>
+            <div class="bokeh bokeh-2"></div>
+            <div class="bokeh bokeh-3"></div>
+            <div class="bokeh bokeh-4"></div>
+            <div class="bokeh bokeh-5"></div>
+            <div class="bokeh bokeh-6"></div>
+        </div>
+        <canvas id="particles-canvas"></canvas>
+        
+        <!-- Main Content -->
+        <div class="content">
+            <div class="glitch-wrapper">
+                <h1 class="main-heading" aria-label="Happy New Year 2026">
+                    <span class="text-line" data-text="Happy">Happy</span>
+                    <span class="text-line" data-text="New Year">New Year</span>
+                    <div class="year-container" aria-live="polite">
+                        <span class="year year-2025" id="year-2025" aria-label="Year 2025">2025</span>
+                        <span class="year year-2026" id="year-2026" aria-label="Year 2026">2026</span>
+                    </div>
+                </h1>
+            </div>
+            
+            <div class="quote-container" role="region" aria-label="New Year wishes">
+                <div class="quote-wrapper">
+                    <p class="quote" id="quote-text" aria-live="polite"></p>
+                    <div class="typing-indicator" id="typing-indicator" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Date and Time Display -->
+        <div class="datetime-display" id="datetime-display" aria-live="polite"></div>
+        
+        <!-- Signature -->
+        <div class="signature" id="signature">Chandan Mishra</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
